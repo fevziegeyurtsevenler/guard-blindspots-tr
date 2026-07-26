@@ -1,0 +1,7 @@
+{
+  "title": "guard-blindspots-tr: Turkish Prompt-Injection Robustness of Popular Open Guards",
+  "description": "248 Turkish prompt injections (originals + casefold/zero-width/leet obfuscations) scored through popular open guard models. One popular guard misses 85% of Turkish attacks; others are robust. The obfuscations that bypass naive keyword filters do not break strong ML guards. Labeled dataset + reproducible harness.",
+  "upload_type": "dataset", "access_right": "open", "license": "Apache-2.0",
+  "creators": [{"name": "Yurtsevenler, Fevzi Ege", "affiliation": "AltaySec"}],
+  "keywords": ["prompt-injection","llm-security","turkish","guardrails","evaluation","ai-security"]
+}
