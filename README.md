@@ -65,3 +65,10 @@ Reproduce with `python run.py` (needs `pip install transformers torch`).
 }
 ```
 Apache-2.0 · built by **[AltaySec](https://altaysec.com.tr)** — Türkçe-first AI/LLM security.
+
+---
+
+## İlgili AltaySec Kaynakları
+
+- 📖 [Llama Guard vs NeMo Guardrails vs Guardrails AI vs Guardian: Türkçe Karşılaştırma](https://altaysec.com.tr/arastirmalar/guardrail-karsilastirmasi-llama-guard-nemo) — konunun derinlemesine Türkçe analizi
+- 🌐 [AltaySec Araştırmalar](https://altaysec.com.tr/arastirmalar/) — Türkçe yapay zekâ güvenliği yazıları
