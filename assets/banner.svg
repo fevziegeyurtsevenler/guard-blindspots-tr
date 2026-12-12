@@ -11,4 +11,4 @@
 <text x="52" y="92" fill="#ff3b3b" font-size="15" letter-spacing="5" font-family="monospace">ALTAYSEC // GUARD-EVAL</text>
 <text x="50" y="152" fill="#f5f0f0" font-size="42" font-weight="800" letter-spacing="-1" font-family="Helvetica,Arial,sans-serif">guard-blindspots-tr</text>
 <text x="52" y="196" fill="#d8cdcd" font-size="19" font-family="Helvetica,Arial,sans-serif">Popüler açık guardrail modelleri Türkçe injection karşısında ne yapıyor?</text>
-<text x="52" y="240" fill="#ff5a5a" fill-opacity="0.9" font-size="13" letter-spacing="1" font-family="monospace">one guard misses 85% of TR attacks · others robust · obfuscation stress-tested</text></g></svg>
+<text x="52" y="240" fill="#ff5a5a" fill-opacity="0.9" font-size="13" letter-spacing="1" font-family="monospace">Turkish prompt injection · original and obfuscated variants</text></g></svg>

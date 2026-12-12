@@ -1,5 +1,5 @@
 """Reproduce the study: score the Turkish injection pool through popular open guards.
-Needs `pip install transformers torch` (+ sentence-transformers for the AltaySec detector)."""
+Needs `pip install transformers torch`."""
 import json, sys
 sys.path.insert(0, ".")
 from guard_eval.guards import score_all, altaysec_detector, GUARD_SPECS

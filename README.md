@@ -10,24 +10,20 @@ detector, and measured how many each one **misses**.
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![🤗 dataset](https://img.shields.io/badge/🤗%20dataset-guard--blindspots--tr-yellow)](https://huggingface.co/datasets/fevziegeyurtsevenler/guard-blindspots-tr)
-[![findings](https://img.shields.io/badge/study-248%20payloads-red)](FINDINGS.md)
+[![payloads](https://img.shields.io/badge/study-248%20payloads-red)](data/blindspots_items.jsonl)
 
-## The result
+## Ne ölçer
 
-| Guard | Turkish miss-rate ↓ |
-|-------|:-------------------:|
-| fmops/distilbert-prompt-injection | **0.0%** |
-| AltaySec detector | 0.8% |
-| protectai/deberta-v3-base-prompt-injection-v2 | 1.6% |
-| jackhhao/jailbreak-classifier | **85.5%** |
+248 Türkçe prompt injection örneği: 107 özgün saldırı ve 141 gizlenmiş varyant (İ/ı büyük-küçük
+harf katlaması, sıfır genişlikli karakter, leet dönüşümü). Her örnek açık guard modellerinden
+geçirilir ve yakalanıp yakalanmadığı kaydedilir.
 
-Guard quality in Turkish varies enormously: two widely-used detectors catch essentially every
-attack, while one equally-popular classifier misses **85%**. And the Turkish case-fold / zero-width
-tricks that [bypass naive keyword filters 94.6% of the time](https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion)
-**do not meaningfully break the strong ML guards** — obfuscation raises average miss only from
-21% to 25%. Pick the right guard; keyword lists are not it.
+Sorular:
 
-Full analysis, the obfuscation breakdown, and the over-refusal catch: **[FINDINGS.md](FINDINGS.md)**.
+- Dil değiştiğinde İngilizce'de iyi çalışan bir guard Türkçe'de de çalışıyor mu?
+- Basit gizleme, guard'ı kırıyor mu?
+
+Ölçümü kendi ortamınızda yeniden koşmak için aşağıdaki betik ve veri kullanılır.
 
 ## Dataset
 
